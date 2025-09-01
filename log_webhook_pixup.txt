@@ -1,0 +1,45 @@
+[2025-08-31 01:57:36] Método: POST
+[2025-08-31 01:57:36] Headers: Array
+(
+    [Host] => caixamisteriosahub.online
+    [User-Agent] => curl/8.13.0
+    [Accept] => */*
+)
+
+[2025-08-31 01:57:36] Recebido: 
+[2025-08-31 01:57:36] Erro: Dados inválidos ou vazios
+[2025-08-31 01:58:20] Método: POST
+[2025-08-31 01:58:20] Headers: Array
+(
+    [Host] => caixamisteriosahub.online
+    [User-Agent] => curl/8.13.0
+    [Accept] => */*
+    [Content-Type] => application/json
+    [Content-Length] => 114
+)
+
+[2025-08-31 01:58:20] Recebido: {"transactionId":"123456","external_id":"987654","status":"PAID","amount":50,"dateApproval":"2025-08-31 02:00:00"}
+[2025-08-31 01:58:20] Status recebido: PAID, Valor: 50
+[2025-08-31 01:58:20] Transação não encontrada ou já processada: 987654
+[2025-08-31 02:01:35] Método: POST
+[2025-08-31 02:01:35] Headers: Array
+(
+    [Host] => caixamisteriosahub.online
+    [User-Agent] => curl/8.13.0
+    [Accept] => */*
+    [Content-Type] => application/json
+    [Content-Length] => 138
+)
+
+[2025-08-31 02:01:35] Recebido: {"transactionId":"10252","external_id":"b0ab13edb1643e0a78f892442c5bc098","status":"PAID","amount":1,"dateApproval":"30/08/2025 22:50:39"}
+[2025-08-31 02:01:35] Status recebido: PAID, Valor: 1
+[2025-08-31 02:01:35] Transação pendente encontrada: ID 154
+[2025-08-31 02:01:35] Valor final (com bônus): 2, Bônus aplicado: 1
+[2025-08-31 02:01:35] Rollover criado: 2
+[2025-08-31 02:08:56] Recebido: {"requestBody":{"transactionType":"RECEIVEPIX","transactionId":"8817b430e84769bb19e0mez1uknv1wxr","external_id":"c1cacfb8485977b47422af77ea45bd18","amount":1,"paymentType":"PIX","status":"PAID","dateApproval":"2025-08-30 23:08:56","creditParty":{"name":"Usu\u00e1rio 10252","email":"usuario10252@gmail.com","taxId":"05545312161"},"debitParty":{"bank":"PIXUP SOLUCOES DE PAGAMENTOS LTDA","taxId":"59.667.922\/0001-08"}}}
+[2025-08-31 02:08:56] Erro: Dados incompletos
+[2025-08-31 02:28:03] Recebido: {"transactionId":"10252","external_id":"02ca6a361935122cc6e72b9a304e5d9a","status":"PAID","amount":50,"dateApproval":"2025-08-31 02:00:00"}
+[2025-08-31 02:28:03] Status recebido: PAID, Valor: 50, External ID: 02ca6a361935122cc6e72b9a304e5d9a
+[2025-08-31 02:28:03] Transação pendente encontrada: ID 156
+[2025-08-31 02:28:03] Valor final (com bônus): 100, Bônus aplicado: 50
+[2025-08-31 02:28:03] Rollover criado: 100
